@@ -24,3 +24,5 @@ if __name__ == '__main__':
 
     cleaned = clean(args.input1, args.input2)
     cleaned.to_csv(args.output, index=False)
+
+    print(f'We have {cleaned.shape[0]} rows and {cleaned.shape[1]} columns in the final dataset.')
